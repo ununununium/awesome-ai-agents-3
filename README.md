@@ -81,6 +81,7 @@
 - [Awesome AI](https://github.com/awesomelistsio/awesome-ai)
 - [Awesome AI Infrastructure](https://github.com/awesomelistsio/awesome-ai-infrastructure)
 - [Awesome AI Research Papers](https://github.com/awesomelistsio/awesome-ai-research-papers)
+- [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups)
 - [Awesome LLMOps](https://github.com/awesomelistsio/awesome-llmops)
 
 ## Contribute
